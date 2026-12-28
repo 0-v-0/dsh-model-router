@@ -1,0 +1,27 @@
+package.json
+  s_678069cc5c45d3::t_a65b7fc74d718f 57-60
+  h_c20d01481bad83 34-35
+pnpm-lock.yaml
+  h_c20d01481bad83 12-13,20,29,167-168,170,187-188,190,209-210,212-216,233-237,738,745,747,751,755,759,762,764,769,778,780-781,783,785,788,791,793-797,802,806,811-815,819
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.5",
+  "base_commit_sha": "64284be9f9659666fb35cd3f7aaa7ae13df42862",
+  "prompts": {},
+  "humans": {
+    "h_c20d01481bad83": {
+      "author": "0-v-0 <kduice@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_678069cc5c45d3": {
+      "agent_id": {
+        "tool": "deepseek-harness",
+        "id": "session-d1cfc626-7d90-4e72-9246-1725bee0a0dc",
+        "model": "maas-deepseek-v4.1-flash-tencent-codeagent"
+      },
+      "human_author": "0-v-0 <kduice@qq.com>"
+    }
+  }
+}
