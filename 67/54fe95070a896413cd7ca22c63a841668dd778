@@ -1,0 +1,19 @@
+package.json
+  s_678069cc5c45d3::t_a65b7fc74d718f 56-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.5",
+  "base_commit_sha": "6754fe95070a896413cd7ca22c63a841668dd778",
+  "prompts": {},
+  "sessions": {
+    "s_678069cc5c45d3": {
+      "agent_id": {
+        "tool": "deepseek-harness",
+        "id": "session-d1cfc626-7d90-4e72-9246-1725bee0a0dc",
+        "model": "maas-deepseek-v4.1-flash-tencent-codeagent"
+      },
+      "human_author": "0-v-0 <kduice@qq.com>"
+    }
+  }
+}
